@@ -4,7 +4,7 @@ My individual contract can be found [here](https://docs.google.com/document/d/1Z
 
 My basic plan is to study and learn how to implement very advanced algorithms, specifically those with discrete math bases (pronounced baseis). The main algorithm I will be focusing on is the Stable Matching Algorithm, as it requires many sub-algorithms which are also very advanced for it to be successfully implemented.
 
-My week one reflection can be found [here](an)
+My week one reflection can be found [here](PLP-One-Week-Reflection)
 | Overall Day | Topic/Application of Topic | Day on Topic | Summary | Links/Projects |
 | :---: | :---: | :---: | :--- | :---: |
 | 1 | GitHub Wiki is Wild | 1 | I created the basic GitHub Wiki and my contact | [GitHub Table](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables) |
