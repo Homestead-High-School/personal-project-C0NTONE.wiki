@@ -1,2 +1,2 @@
-
-PLP One Week Reflection
+![PLP Week 1 pt 1](https://github.com/Homestead-High-School/personal-project-C0NTONE/blob/main/PLP%201%20week-1.png)
+![PLP Week 1 pt 2](https://github.com/Homestead-High-School/personal-project-C0NTONE/blob/main/PLP%201%20week-1.png)
